@@ -1,0 +1,1 @@
+.picture{aspect-ratio:3/4;position:relative;overflow:hidden}.picture .view{aspect-ratio:3/4;isolation:isolate;position:absolute}.picture img{width:100%;height:100%;position:absolute;inset:0}.picture .placed{position:absolute;inset:0}.picture .placed>div{isolation:isolate;position:absolute}.picture .cloth-only{object-fit:cover}
